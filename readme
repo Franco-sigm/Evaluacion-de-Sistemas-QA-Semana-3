@@ -1,0 +1,14 @@
+Informe de Pruebas Automatizadas
+Se realizaron pruebas automáticas usando Selenium para verificar el correcto funcionamiento de la calculadora de fuerza.
+Las pruebas consistieron en ingresar distintos valores de masa y aceleración, y comparar el resultado mostrado por la aplicación con el valor esperado.
+
+N°	Masa	Aceleración	Resultado Esperado	Resultado Obtenido	Estado
+1	2	9	18.0	18.0	Exitosa
+2	8	-10	-80.0	-80.0	Exitosa
+3	2	-9	-18.0	-18.0	Exitosa
+4	8	-10	-80.0	-80.0	Exitosa
+Notas:
+
+Las pruebas fueron exitosas para valores positivos y negativos.
+Se comprobó que la aplicación responde correctamente ante diferentes combinaciones de entrada.
+El resultado se muestra correctamente en la interfaz y es detectado por los tests automatizados.
