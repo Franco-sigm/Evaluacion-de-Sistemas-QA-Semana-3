@@ -1,0 +1,22 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Calculadora de Fuerza</title> 
+</head> 
+<body> 
+    <h1>Calculadora de Fuerza</h1> 
+    <form action="/calcular" method="post"> 
+        <label for="masa">Masa (Kg):</label><br> 
+        <input type="text" id="masa" name="masa"><br><br> 
+        <label for="aceleracion">Aceleración (m/s^2):</label><br> 
+        <input type="text" id="aceleracion" name="aceleracion"><br><br> 
+        <input type="submit" value="Calcular"> 
+    </form> 
+    {% if fuerza %} 
+    <h2>Fuerza (N):</h2> 
+    <p>{{ fuerza }}</p> 
+    {% endif %}       
+</body> 
+</html> 
