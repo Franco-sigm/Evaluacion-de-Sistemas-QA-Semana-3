@@ -23,6 +23,7 @@ def probar_fuerza(masa, aceleracion, resultado_esperado):
     # Hacer clic en el botón "Calcular" 
     btn_calcular = driver.find_element("xpath","//input[@type='submit']") 
     btn_calcular.click() 
+    time.sleep(2)  # Esperar a que la página se actualice
  
     # Obtener el resultado de la página 
     resultado_pagina = driver.find_element("xpath","//p").text 
@@ -33,13 +34,11 @@ def probar_fuerza(masa, aceleracion, resultado_esperado):
     else: 
         print(f"La prueba falló para masa {masa} y aceleración {aceleracion}") 
  
+ 
 probar_fuerza(2, 9, "18.0") 
-probar_fuerza(8, -10, "-80.0") 
- 
-# Cerrar el navegador 
-driver.quit() 
- 
- 
+probar_fuerza(8, -10, "-80.0")
+probar_fuerza(2, -9, "18.0")
+probar_fuerza(8, -10, "-80.0")
 
-probar_fuerza(2, 9, "18.0") 
-probar_fuerza(8, -10, "-80.0") 
+driver.quit()
+
