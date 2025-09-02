@@ -10,7 +10,7 @@ def index():
 def calcular(): 
     masa = float(request.form['masa']) 
     aceleracion = float(request.form['aceleracion']) 
-    fuerza  = abs(masa) * abs(aceleracion)
+    fuerza  = masa * aceleracion
     return render_template('index.html', fuerza=fuerza) 
  
 if __name__ == '__main__': 
